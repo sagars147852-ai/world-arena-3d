@@ -1,75 +1,102 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#070b18">
-<meta name="description" content="World Arena 3D — your sports and gaming universe.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426"><title>World Arena 3D</title>
 <link rel="manifest" href="manifest.json">
-<title>World Arena 3D | Play Beyond Limits</title>
 <style>
-:root{--bg:#070b18;--panel:#111a30;--panel2:#172440;--line:#29385b;--cyan:#47e7f5;--gold:#ffc96b;--muted:#a6b2cb;--white:#f6f8ff;--purple:#9d7bff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#263c78 0,#10152c 34%,var(--bg) 72%);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
-header{position:sticky;top:0;z-index:20;background:#080d1deF;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff18;padding:13px 16px}.top{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:18px;font-weight:1000;letter-spacing:.7px}.brand em{font-style:normal;color:var(--cyan)}.brand small{display:block;color:#aeb9d4;font-size:9px;letter-spacing:3px;margin-top:2px}.status{font-size:10px;color:#a8fff4;border:1px solid #47e7f555;background:#47e7f511;padding:7px 10px;border-radius:30px;font-weight:800;letter-spacing:1px}
-main{max-width:1100px;margin:auto;padding:20px 15px 100px}.hero{position:relative;overflow:hidden;border:1px solid #9aafff42;border-radius:28px;padding:28px 22px;min-height:300px;background:linear-gradient(112deg,#151d42 0%,#172a51 48%,#351d5a 100%);box-shadow:0 22px 70px #0008,inset 0 1px #ffffff22}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none}.hero:before{width:270px;height:270px;right:-40px;top:8px;border:1px solid #8cf8ff66;box-shadow:0 0 0 18px #8cf8ff0d,0 0 0 40px #8cf8ff0a,0 0 55px #48dff755;transform:rotateX(65deg) rotateZ(-18deg)}.hero:after{width:150px;height:150px;right:55px;bottom:-95px;background:#8d70ff55;filter:blur(24px)}.hero-copy{position:relative;z-index:2;max-width:570px}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:#aefaff;background:#47e7f514;border:1px solid #47e7f54a;border-radius:30px;padding:7px 11px;font-size:10px;font-weight:900;letter-spacing:1.6px}.dot{width:7px;height:7px;border-radius:50%;background:#5affbd;box-shadow:0 0 12px #5affbd}.hero h1{font-size:clamp(38px,8vw,66px);line-height:.98;letter-spacing:-2px;margin:19px 0 12px;font-weight:1000}.hero h1 span{background:linear-gradient(90deg,#fff 0%,#7defff 45%,#c0a4ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:#c5d0e9;font-size:14px;line-height:1.65;max-width:430px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:0;border-radius:12px;padding:12px 17px;font-weight:900;font-size:12px;cursor:pointer}.primary{background:linear-gradient(100deg,var(--cyan),#9bf8e4);color:#071322;box-shadow:0 8px 25px #47e7f533}.secondary{background:#ffffff12;border:1px solid #ffffff38;color:white}.arena-art{position:absolute;right:6%;bottom:30px;width:270px;height:150px;transform:perspective(500px) rotateX(58deg) rotateZ(-22deg);border:2px solid #8df7ff;background:repeating-linear-gradient(90deg,#147e77 0 20px,#116b68 20px 40px);border-radius:18px;box-shadow:0 22px 45px #0009,0 0 28px #47e7f555}.arena-art:before{content:"";position:absolute;inset:22px 60px;border:2px solid #c4fff8;border-radius:50%}.arena-art:after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:2px solid #c4fff8}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0 25px}.stat{background:#111a30bd;border:1px solid #ffffff16;border-radius:15px;padding:12px;text-align:center}.stat b{display:block;font-size:17px;color:var(--cyan)}.stat small{font-size:9px;color:var(--muted);letter-spacing:1px}
-.section{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:27px 2px 13px}.section h2{font-size:19px;margin:0;letter-spacing:-.4px}.section p{font-size:10px;color:var(--muted);margin:4px 0 0}.hint{font-size:10px;color:var(--cyan)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.tile{position:relative;overflow:hidden;text-align:left;color:var(--white);border:1px solid #ffffff1c;background:linear-gradient(145deg,#1a2746,#10182c 75%);border-radius:18px;padding:16px;min-height:137px;cursor:pointer;box-shadow:0 10px 24px #0003;transition:transform .2s,border-color .2s}.tile:active{transform:scale(.98)}.tile:before{content:"";position:absolute;width:95px;height:95px;right:-28px;top:-35px;border-radius:50%;background:radial-gradient(circle,#5ceaff30,transparent 70%)}.tile:hover{border-color:#58e8f477;transform:translateY(-2px)}.emoji{font-size:31px;display:block;margin-bottom:12px;filter:drop-shadow(0 5px 8px #0008)}.tile b{font-size:14px;display:block}.tile small{display:block;color:var(--muted);font-size:10px;margin-top:5px}.arrow{position:absolute;right:13px;bottom:13px;color:var(--cyan);font-size:17px}
-.panel{border:1px solid #ffffff1c;background:linear-gradient(145deg,#131e36,#0d1426);border-radius:19px;padding:15px;box-shadow:0 12px 30px #0003}.match{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:13px 0;border-bottom:1px solid #ffffff12}.match:last-child{border:0}.teams{font-size:13px;font-weight:850}.meta{font-size:10px;color:var(--muted);margin-top:4px}.score{text-align:right;color:var(--gold);font-size:11px;font-weight:900}.tag{display:inline-block;color:#ffd28a;border:1px solid #ffc96b55;background:#ffc96b12;border-radius:30px;padding:5px 8px;font-size:9px}.notice{font-size:10px;color:var(--muted);line-height:1.6}.ad-slot{margin:17px 0;border:1px dashed #7184ad66;border-radius:13px;padding:16px;text-align:center;color:#8795b4;font-size:9px;letter-spacing:1.2px;background:#ffffff06}
-.view{display:none}.view.active{display:block}.back{background:#ffffff12;border:1px solid #ffffff25;color:white;border-radius:10px;padding:9px 13px;margin:4px 0 12px}.game-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.game-actions button{flex:1;min-width:110px;background:#172747;color:white;border:1px solid #47e7f555;padding:12px;border-radius:12px;font-weight:900}#gameCanvas{width:100%;height:230px;display:block;border-radius:14px;background:#145b50;touch-action:manipulation}input{width:100%;background:#080f20;color:white;border:1px solid #ffffff30;padding:11px;border-radius:10px;margin:5px 0 10px}
-.tabs{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;justify-content:space-around;background:#080d1df2;backdrop-filter:blur(16px);border-top:1px solid #ffffff1a;padding:8px 4px calc(8px + env(safe-area-inset-bottom))}.tabs button{background:none;border:0;color:#8996b3;font-size:9px;padding:4px 12px;cursor:pointer}.tabs button strong{display:block;font-size:19px;margin-bottom:2px}.tabs button.active{color:var(--cyan)}footer{text-align:center;color:#74819f;font-size:9px;padding:25px 10px}
-@media(min-width:680px){main{padding-top:28px}.hero{padding:40px;min-height:340px}.grid{grid-template-columns:repeat(3,1fr)}.tile{min-height:150px}.stats{max-width:540px}.arena-art{width:340px;height:190px;right:8%}}
-@media(max-width:480px){.arena-art{width:130px;height:85px;right:-9px;bottom:17px;opacity:.7}.hero{min-height:300px}.hero-copy{max-width:92%}.hero h1{font-size:42px}.hero p{max-width:260px}.status{font-size:8px;padding:6px 8px}}
+:root{--bg:#071426;--panel:#10233d;--panel2:#162e4d;--cyan:#28d7e5;--gold:#ffc857;--white:#f3f7ff;--muted:#9fb2c9;--green:#43d99b;--red:#ff6b78}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#17395b 0,#071426 52%);color:var(--white);font:16px system-ui,Arial,sans-serif;min-height:100vh}
+header{padding:22px 16px 16px;text-align:center;border-bottom:1px solid #294563;background:#071426cc}
+.logo{font-weight:900;letter-spacing:2px;color:var(--cyan);font-size:clamp(25px,6vw,38px)}.tag{color:var(--muted);font-size:12px;letter-spacing:2px}
+main{max-width:980px;margin:auto;padding:18px 14px 90px}.hero{background:linear-gradient(120deg,#143b5c,#10233d 70%);border:1px solid #2c5878;border-radius:22px;padding:22px;margin-bottom:18px}.hero h1{font-size:28px;margin:0 0 8px}.hero p{color:#c2d3e6;margin:0}
+.section-title{font-size:20px;margin:24px 2px 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+.tile{background:linear-gradient(145deg,#183452,#0d1e34);border:1px solid #2b4b68;border-radius:18px;padding:17px 13px;min-height:130px;cursor:pointer;text-align:left;color:var(--white);transition:.15s}
+.tile:active{transform:scale(.98)}.emoji{font-size:31px}.tile b{display:block;margin:8px 0 3px}.tile small{color:var(--muted)}
+button{border:0;border-radius:12px;padding:12px 16px;font-weight:800;background:var(--cyan);color:#052033;cursor:pointer;margin:4px}
+button.secondary{background:#294766;color:var(--white)}button.gold{background:var(--gold);color:#302000}
+.game{display:none;background:linear-gradient(160deg,#102a46,#071426);border:1px solid #2b4b68;border-radius:20px;padding:20px;margin-top:18px;min-height:calc(100svh - 150px)}
+.game.active{display:flex;flex-direction:column;justify-content:space-between;gap:14px;animation:gameIn .22s ease-out}
+.game h2{font-size:clamp(25px,6vw,34px)}
+.game .playfield{flex:1;min-height:36svh;justify-content:center}
+.game .big{font-size:clamp(64px,18vw,110px)}
+.game .choices{gap:12px}
+.game button{font-size:clamp(16px,4vw,20px);min-height:54px;min-width:92px;padding:14px 18px;touch-action:manipulation}
+.game .secondary{font-size:14px;min-height:44px}
+.game .scorebar{justify-content:space-between}
+.game .stat{flex:1;text-align:center;padding:12px 8px}
+.game .stat strong{font-size:clamp(22px,6vw,30px)}
+.game input[type=range]{height:32px}
+@keyframes gameIn{from{opacity:.65;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.game .playfield{box-shadow:inset 0 0 35px #07142666}
+.game .playfield>div{max-width:100%}
+.game .choices button{min-height:58px}
+@media(max-width:600px){
+ body.game-open main{padding:8px 9px 18px}
+ body.game-open header{display:none}
+ body.game-open main>.hero,body.game-open main>.section-title,body.game-open main>.grid,body.game-open main>.notice,body.game-open main>footer{display:none}
+ .game{border-radius:16px;padding:12px 10px;margin:0;min-height:calc(100svh - 12px);border:0}
+ .game.active{gap:10px}
+ .game .playfield{min-height:42svh;border-radius:18px;padding:20px 12px}
+ .game .choices button,.game>button.gold{flex:1}.game .scorebar{gap:6px}.game .stat{min-width:0}
+}.game h2{margin:2px 0 8px}.muted{color:var(--muted)}.scorebar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.stat{background:#1a3451;border-radius:12px;padding:9px 12px;min-width:85px}.stat small{display:block;color:var(--muted);font-size:11px}.stat strong{font-size:20px}
+.playfield{background:linear-gradient(#173d5c,#10233b);border:1px solid #315978;border-radius:16px;min-height:190px;padding:16px;text-align:center;display:flex;align-items:center;justify-content:center;flex-direction:column;margin:12px 0}
+.big{font-size:48px}.choices{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.notice{font-size:12px;color:var(--muted);line-height:1.5;margin-top:20px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+input[type=range]{width:min(100%,320px);accent-color:var(--cyan)}
+#result{font-weight:800;color:var(--gold);min-height:24px}
+@media(max-width:480px){.hero h1{font-size:24px}.game{padding:13px}}
 </style>
 </head>
 <body>
-<header><div class="top"><div class="brand">🌐 WORLD <em>ARENA</em> 3D<small>SPORTS • GAMES • ENTERTAINMENT</small></div><div class="status">● ARENA ONLINE</div></div></header>
+<header><div class="logo">WORLD ARENA 3D</div><div class="tag">SPORTS • GAMES • ENTERTAINMENT</div></header>
 <main>
-<section id="home" class="view active">
- <div class="hero"><div class="hero-copy"><div class="eyebrow"><i class="dot"></i> WELCOME TO THE ARENA</div><h1>PLAY BEYOND<br><span>LIMITS.</span></h1><p>Your sports and gaming universe. Explore arenas, challenge yourself and follow the action — all in one place.</p><div class="actions"><button class="btn primary" onclick="showView('games')">EXPLORE GAMES ↗</button><button class="btn secondary" onclick="showView('live')">MATCH CENTRE</button></div></div><div class="arena-art"></div></div>
- <div class="stats"><div class="stat"><b>06</b><small>SPORT CATEGORIES</small></div><div class="stat"><b>01</b><small>PLAYABLE MINI GAME</small></div><div class="stat"><b>24/7</b><small>ARENA ACCESS*</small></div></div>
- <div class="section"><div><h2>Choose Your Arena</h2><p>Pick a sport and enter the action</p></div><span class="hint">EXPLORE ↗</span></div>
- <div class="grid">
-  <button class="tile" onclick="openCategory('Cricket')"><span class="emoji">🏏</span><b>Cricket Arena</b><small>Matches • Mini games</small><span class="arrow">↗</span></button>
-  <button class="tile" onclick="openCategory('Football')"><span class="emoji">⚽</span><b>Football Arena</b><small>Scores • Penalty game</small><span class="arrow">↗</span></button>
-  <button class="tile" onclick="openCategory('Racing')"><span class="emoji">🏎️</span><b>Racing Arena</b><small>Arcade racing</small><span class="arrow">↗</span></button>
-  <button class="tile" onclick="openCategory('Wrestling')"><span class="emoji">🤼</span><b>Wrestling Arena</b><small>Events • Highlights</small><span class="arrow">↗</span></button>
-  <button class="tile" onclick="openCategory('Basketball')"><span class="emoji">🏀</span><b>Basketball Arena</b><small>Scores • Games</small><span class="arrow">↗</span></button>
-  <button class="tile" onclick="openCategory('More Sports')"><span class="emoji">🎾</span><b>More Sports</b><small>Tennis • Boxing • Esports</small><span class="arrow">↗</span></button>
- </div>
- <div class="section"><div><h2>Match Centre</h2><p>Sample schedule preview</p></div><span class="tag">DEMO DATA</span></div>
- <div class="panel">
-  <div class="match"><div><div class="teams">🇵🇰 Pakistan vs Australia 🇦🇺</div><div class="meta">Cricket • Sample fixture</div></div><div class="score">UPCOMING</div></div>
-  <div class="match"><div><div class="teams">Manchester City vs Arsenal</div><div class="meta">Football • Sample fixture</div></div><div class="score">UPCOMING</div></div>
-  <div class="match"><div><div class="teams">World Wrestling Event</div><div class="meta">Wrestling • Event listing</div></div><div class="score">SCHEDULE</div></div>
-  <p class="notice">These are sample listings, not verified live fixtures or scores. Real-time information requires a sports-data provider.</p>
- </div>
- <div class="ad-slot">ADVERTISEMENT SPACE • AVAILABLE AFTER AD NETWORK APPROVAL</div>
-</section>
-<section id="games" class="view"><button class="back" onclick="showView('home')">← HOME</button><div class="section"><div><h2>Gaming Zone</h2><p>Choose a game to play</p></div><span class="tag">EARLY ACCESS</span></div>
- <div class="grid">
-  <button class="tile" onclick="startPenalty()"><span class="emoji">⚽</span><b>Penalty Shootout</b><small>Playable mini game</small><span class="arrow">↗</span></button>
-  <button class="tile" onclick="comingSoon('Cricket Challenge')"><span class="emoji">🏏</span><b>Cricket Challenge</b><small>Coming in next update</small><span class="arrow">↗</span></button>
-  <button class="tile" onclick="comingSoon('3D Racing')"><span class="emoji">🏎️</span><b>3D Racing</b><small>Coming in next update</small><span class="arrow">↗</span></button>
-  <button class="tile" onclick="comingSoon('Basketball Shot')"><span class="emoji">🏀</span><b>Basketball Shot</b><small>Coming in next update</small><span class="arrow">↗</span></button>
- </div>
- <div id="gamePanel" class="panel" style="display:none;margin-top:14px"><h3 id="gameTitle">Penalty Shootout</h3><canvas id="gameCanvas" width="700" height="360"></canvas><p id="gameStatus" class="notice">Tap SHOOT to take your penalty.</p><div class="game-actions"><button onclick="shoot()">⚽ SHOOT</button><button onclick="resetGame()">↻ RESTART</button></div><p class="notice">Playable prototype. More original games can be added in future updates.</p></div></section>
-<section id="live" class="view"><button class="back" onclick="showView('home')">← HOME</button><div class="section"><div><h2>Live Sports Hub</h2><p>Follow matches and official coverage</p></div><span class="tag">NOT CONNECTED</span></div><div class="panel"><h3>Watch & Follow</h3><p class="notice">This section is prepared for official live-score feeds, licensed streaming links and highlights. Live broadcasts require permission from rights holders.</p></div><div class="ad-slot">ADVERTISEMENT SPACE</div></section>
-<section id="profile" class="view"><div class="section"><div><h2>Updates & Settings</h2><p>World Arena 3D control centre</p></div></div><div class="panel"><h3>Device Update Notice</h3><p class="notice">This notice is saved only on this device; it is not a global admin panel.</p><input id="noticeInput" placeholder="Write an update announcement"><button class="btn primary" onclick="saveNotice()">SAVE NOTICE</button><p id="savedNotice" class="notice"></p></div><div class="panel" style="margin-top:12px"><h3>Coming to the Arena</h3><p class="notice">More original games • Real match APIs • User profiles • Cloud admin panel • Notifications • Monetization setup.</p></div></section>
-<footer>WORLD ARENA 3D • PROTOTYPE BUILD 0.2<br>*Arena website availability depends on hosting and internet access.<br>All team, league and event names belong to their respective owners.</footer>
-</main>
-<nav class="tabs"><button class="active" onclick="showView('home',this)"><strong>⌂</strong>HOME</button><button onclick="showView('games',this)"><strong>🎮</strong>GAMES</button><button onclick="showView('live',this)"><strong>📺</strong>LIVE</button><button onclick="showView('profile',this)"><strong>⚙</strong>UPDATES</button></nav>
+<section class="hero"><h1>Play Beyond Limits</h1><p>Welcome to your sports arena. Choose a challenge, play, beat your best score and enjoy!</p></section>
+<h2 class="section-title">🏆 Gaming Zone</h2>
+<div class="grid">
+<button class="tile" onclick="openGame('penalty')"><span class="emoji">⚽</span><b>Penalty Shootout</b><small>10 shots • goalkeeper challenge</small></button>
+<button class="tile" onclick="openGame('cricket')"><span class="emoji">🏏</span><b>Cricket Challenge</b><small>Time your batting • score runs</small></button>
+<button class="tile" onclick="openGame('racing')"><span class="emoji">🏎️</span><b>Racing Challenge</b><small>Dodge traffic • survive the track</small></button>
+<button class="tile" onclick="openGame('basket')"><span class="emoji">🏀</span><b>Basketball Shot</b><small>Aim and score baskets</small></button>
+<button class="tile" onclick="openGame('tennis')"><span class="emoji">🎾</span><b>Tennis Rally</b><small>Hit at the right moment</small></button>
+<button class="tile" onclick="openGame('target')"><span class="emoji">🎯</span><b>Target Challenge</b><small>Test your accuracy</small></button>
+</div>
+
+<section class="game" id="penalty"><button class="secondary" onclick="home()">← All Games</button><h2>⚽ Penalty Shootout</h2><p class="muted">Choose a direction. The goalkeeper will try to save your shot.</p><div class="scorebar"><div class="stat"><small>Shot</small><strong id="pshot">0/10</strong></div><div class="stat"><small>Goals</small><strong id="pgoal">0</strong></div><div class="stat"><small>Best</small><strong id="pbest">0</strong></div></div><div class="playfield"><div class="big" id="pgoalie">🧤</div><div id="pmsg">Ready for kick-off?</div></div><div class="choices"><button onclick="penalty('Left')">⬅ Left</button><button onclick="penalty('Centre')">⬆ Centre</button><button onclick="penalty('Right')">Right ➡</button></div><div id="presult"></div><button class="gold" onclick="resetPenalty()">Restart Match</button></section>
+
+<section class="game" id="cricket"><button class="secondary" onclick="home()">← All Games</button><h2>🏏 Cricket Challenge</h2><p class="muted">Play 12 balls. Tap a shot when the ball arrives. Timing decides the runs.</p><div class="scorebar"><div class="stat"><small>Score</small><strong id="cscore">0/0</strong></div><div class="stat"><small>Balls</small><strong id="cballs">0/12</strong></div><div class="stat"><small>Best</small><strong id="cbest">0</strong></div></div><div class="playfield"><div class="big" id="cball">🏏</div><div id="cmsg">Ready, batter?</div></div><button class="gold" onclick="cricketShot()">🏏 PLAY SHOT</button><button class="secondary" onclick="resetCricket()">New Innings</button><div id="cresult"></div></section>
+
+<section class="game" id="racing"><button class="secondary" onclick="home()">← All Games</button><h2>🏎️ Racing Challenge</h2><p class="muted">Move left or right to avoid other cars. Complete 20 track points.</p><div class="scorebar"><div class="stat"><small>Distance</small><strong id="rdist">0/20</strong></div><div class="stat"><small>Crashes</small><strong id="rcrash">0</strong></div><div class="stat"><small>Best</small><strong id="rbest">0</strong></div></div><div class="playfield"><div class="big" id="rtrack">🚗</div><div id="rmsg">Choose your lane and race!</div><div style="font-size:30px" id="robstacle">🛣️</div></div><div class="choices"><button onclick="raceMove(-1)">⬅ Left</button><button onclick="raceMove(1)">Right ➡</button><button class="gold" onclick="raceStep()">DRIVE</button></div><button class="secondary" onclick="resetRace()">Restart Race</button><div id="rresult"></div></section>
+
+<section class="game" id="basket"><button class="secondary" onclick="home()">← All Games</button><h2>🏀 Basketball Shot</h2><p class="muted">Set your power, then shoot. Make 10 attempts.</p><div class="scorebar"><div class="stat"><small>Shots</small><strong id="bshots">0/10</strong></div><div class="stat"><small>Baskets</small><strong id="bscore">0</strong></div><div class="stat"><small>Best</small><strong id="bbest">0</strong></div></div><div class="playfield"><div class="big" id="bhoop">🏀 🏀</div><div id="bmsg">Find the right power!</div><label>Shot power: <b id="bpowerval">60</b></label><input id="bpower" type="range" min="1" max="100" value="60" oninput="bpowerval.textContent=this.value"></div><button class="gold" onclick="basketShot()">SHOOT</button><button class="secondary" onclick="resetBasket()">Restart</button><div id="bresult"></div></section>
+
+<section class="game" id="tennis"><button class="secondary" onclick="home()">← All Games</button><h2>🎾 Tennis Rally</h2><p class="muted">Tap HIT when the ball is in the hitting zone. Build a rally of 10.</p><div class="scorebar"><div class="stat"><small>Rally</small><strong id="trally">0/10</strong></div><div class="stat"><small>Best</small><strong id="tbest">0</strong></div></div><div class="playfield"><div class="big" id="tball">🎾</div><div id="tmsg">Ball is coming...</div></div><button class="gold" onclick="tennisHit()">🎾 HIT NOW</button><button class="secondary" onclick="resetTennis()">New Rally</button><div id="tresult"></div></section>
+
+<section class="game" id="target"><button class="secondary" onclick="home()">← All Games</button><h2>🎯 Target Challenge</h2><p class="muted">Choose the target zone. Score points with accurate shots.</p><div class="scorebar"><div class="stat"><small>Attempts</small><strong id="qshots">0/10</strong></div><div class="stat"><small>Points</small><strong id="qscore">0</strong></div><div class="stat"><small>Best</small><strong id="qbest">0</strong></div></div><div class="playfield"><div class="big" id="qtarget">🎯</div><div id="qmsg">Aim carefully!</div></div><div class="choices"><button onclick="targetShot('Outer')">Outer</button><button onclick="targetShot('Middle')">Middle</button><button onclick="targetShot('Bullseye')">Bullseye</button></div><button class="secondary" onclick="resetTarget()">Restart</button><div id="qresult"></div></section>
+
+<h2 class="section-title">📅 Match Centre</h2><div class="hero"><b>Sample Fixtures</b><p>Pakistan vs Australia • Manchester City vs Arsenal • World Wrestling Event</p><p class="notice">These are demonstration fixtures only, not verified live schedules or live scores.</p></div>
+<div class="notice">World Arena 3D is an early web-game prototype. Scores are saved only in this browser on this device. Live scores, real multiplayer, streaming and full 3D-engine games are not included yet.</div>
+</main><footer>WORLD ARENA 3D • Play Fair • Have Fun</footer>
 <script>
-if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-function showView(id,btn){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');else{let i={home:0,games:1,live:2,profile:3}[id];document.querySelectorAll('.tabs button')[i].classList.add('active')}window.scrollTo({top:0,behavior:'smooth'})}
-function openCategory(name){showView('games');document.getElementById('gamePanel').style.display='block';document.getElementById('gameTitle').textContent=name+' Arena';document.getElementById('gameStatus').textContent=name==='Football'?'Try the Penalty Shootout below.':name+' content and original game module are planned for a future update.';if(name==='Football')drawField()}
-function comingSoon(name){alert(name+' is planned for a future update.')}
-let attempts=0,goals=0;const c=document.getElementById('gameCanvas'),ctx=c.getContext('2d');
-function drawField(ballX=350,ballY=300,keeperX=350){ctx.clearRect(0,0,700,360);ctx.fillStyle='#145b50';ctx.fillRect(0,0,700,360);ctx.strokeStyle='#d7fff0';ctx.lineWidth=5;ctx.strokeRect(125,25,450,300);ctx.strokeRect(235,25,230,90);ctx.beginPath();ctx.arc(350,110,55,0,Math.PI*2);ctx.stroke();ctx.fillStyle='#eaf5ff';ctx.fillRect(245,25,210,12);ctx.fillStyle='#ffc96b';ctx.fillRect(keeperX-35,75,70,22);ctx.fillStyle='#162b43';ctx.beginPath();ctx.arc(keeperX,63,14,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(ballX,ballY,10,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fff';ctx.font='bold 18px system-ui';ctx.fillText('GOALS: '+goals+' / '+attempts,20,345)}
-function startPenalty(){showView('games');document.getElementById('gamePanel').style.display='block';document.getElementById('gameTitle').textContent='Penalty Shootout';attempts=0;goals=0;drawField();document.getElementById('gameStatus').textContent='Tap SHOOT. Beat the goalkeeper to score!'}
-function shoot(){if(attempts>=10){document.getElementById('gameStatus').textContent='Full time! Final score: '+goals+'/10. Restart to play again.';return}attempts++;let aim=[260,350,440][Math.floor(Math.random()*3)],keeper=[260,350,440][Math.floor(Math.random()*3)],scored=aim!==keeper;if(scored)goals++;drawField(aim,scored?125:95,keeper);document.getElementById('gameStatus').textContent=(scored?'GOAL! ⚽':'SAVED! 🧤')+' Score: '+goals+'/'+attempts+' — '+(10-attempts)+' shots left.'}
-function resetGame(){attempts=0;goals=0;drawField();document.getElementById('gameStatus').textContent='New match! Take 10 shots.'}
-function saveNotice(){let v=document.getElementById('noticeInput').value;localStorage.setItem('wa_notice',v);document.getElementById('savedNotice').textContent=v?'Saved on this device: '+v:'No notice entered.'}
-let old=localStorage.getItem('wa_notice');if(old)document.getElementById('savedNotice').textContent='Saved on this device: '+old;drawField();
-</script>
-</body></html>
+const $=id=>document.getElementById(id), best=(k)=>Number(localStorage.getItem('wa3d_'+k)||0), save=(k,v)=>{if(v>best(k))localStorage.setItem('wa3d_'+k,v)};
+function openGame(id){document.querySelectorAll('.game').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});refreshBests()}
+function home(){document.querySelectorAll('.game').forEach(x=>x.classList.remove('active'));window.scrollTo({top:0,behavior:'smooth'})}
+function refreshBests(){$('pbest').textContent=best('penalty');$('cbest').textContent=best('cricket');$('rbest').textContent=best('racing');$('bbest').textContent=best('basket');$('tbest').textContent=best('tennis');$('qbest').textContent=best('target')}
+let ps=0,pg=0;function penalty(d){if(ps>=10)return;let g=['Left','Centre','Right'][Math.floor(Math.random()*3)];let goal=d!==g;ps++;if(goal)pg++;$('pshot').textContent=ps+'/10';$('pgoal').textContent=pg;$('pgoalie').textContent=g==='Left'?'🧤⬅':g==='Right'?'➡🧤':'🧤';$('pmsg').textContent=goal?'⚽ GOAL!':'🧤 SAVED!';$('presult').textContent='You shot '+d+'. Goalkeeper moved '+g+'.';if(ps===10){save('penalty',pg);$('presult').textContent+=' Full time! Final score: '+pg+'/10.';refreshBests()}}
+function resetPenalty(){ps=pg=0;$('pshot').textContent='0/10';$('pgoal').textContent='0';$('pmsg').textContent='Ready for kick-off?';$('pgoalie').textContent='🧤';$('presult').textContent=''}
+let cs=0,cb=0,co=0;function cricketShot(){if(cb>=12)return;let r=Math.random();let runs=r<.12?0:r<.35?1:r<.57?2:r<.72?3:r<.91?4:6;if(runs===0)co++;else cs+=runs;cb++;$('cscore').textContent=cs+'/'+co;$('cballs').textContent=cb+'/12';$('cball').textContent=runs===0?'❌':'🏏';$('cmsg').textContent=runs===0?'OUT!':runs===6?'SIX!':runs===4?'FOUR!':runs+' run(s)';if(cb===12){save('cricket',cs);$('cresult').textContent='Innings over! Final score '+cs+'/'+co+'.';refreshBests()}}
+function resetCricket(){cs=cb=co=0;$('cscore').textContent='0/0';$('cballs').textContent='0/12';$('cmsg').textContent='Ready, batter?';$('cball').textContent='🏏';$('cresult').textContent=''}
+let rd=0,rc=0,rl=1;function raceMove(n){rl=Math.max(0,Math.min(2,rl+n));$('rtrack').textContent=['🚙','🏎️','🚗'][rl]}
+function raceStep(){if(rd>=20||rc>=3)return;rd++;let hit=Math.random()<.27;if(hit)rc++;$('robstacle').textContent=hit?'🚧':'🛣️';$('rdist').textContent=rd+'/20';$('rcrash').textContent=rc;$('rmsg').textContent=hit?'Crash! Change lane next time.':'Clear road! Keep going.';if(rd===20||rc===3){save('racing',rd-(rc*3));$('rresult').textContent=rd===20?'Race complete!':'Race over: too many crashes.';refreshBests()}}
+function resetRace(){rd=rc=0;rl=1;$('rdist').textContent='0/20';$('rcrash').textContent='0';$('rmsg').textContent='Choose your lane and race!';$('robstacle').textContent='🛣️';$('rresult').textContent='';$('rtrack').textContent='🏎️'}
+let bs=0,bm=0;function basketShot(){if(bs>=10)return;let p=Number($('bpower').value);let success=Math.random()<Math.max(.08,1-Math.abs(p-72)/100);bs++;if(success)bm++;$('bshots').textContent=bs+'/10';$('bscore').textContent=bm;$('bhoop').textContent=success?'🏀 🥅':'🏀';$('bmsg').textContent=success?'SWISH! Basket scored!':'Missed! Adjust your power.';if(bs===10){save('basket',bm);$('bresult').textContent='Final: '+bm+'/10 baskets.';refreshBests()}}
+function resetBasket(){bs=bm=0;$('bshots').textContent='0/10';$('bscore').textContent='0';$('bmsg').textContent='Find the right power!';$('bhoop').textContent='🏀 🏀';$('bresult').textContent=''}
+let tr=0;function tennisHit(){if(tr>=10)return;let ok=Math.random()<.68; if(ok)tr++;else tr=0;$('trally').textContent=tr+'/10';$('tball').textContent=ok?'🎾':'💥';$('tmsg').textContent=ok?'Great hit! Rally continues.':'Missed! Rally restarted.';if(tr>=10){save('tennis',tr);$('tresult').textContent='Amazing! You completed a 10-hit rally.';refreshBests()}}
+function resetTennis(){tr=0;$('trally').textContent='0/10';$('tball').textContent='🎾';$('tmsg').textContent='Ball is coming...';$('tresult').textContent=''}
+let qs=0,qp=0;function targetShot(d){if(qs>=10)return;let n=Math.random();let points=d==='Bullseye'?(n<.38?10:n<.65?5:0):d==='Middle'?(n<.55?5:n<.8?2:0):(n<.5?2:0);qs++;qp+=points;$('qshots').textContent=qs+'/10';$('qscore').textContent=qp;$('qtarget').textContent=points===10?'🎯✨':points?'🎯':'❌';$('qmsg').textContent=points+' points!';if(qs===10){save('target',qp);$('qresult').textContent='Challenge complete! Total: '+qp+' points.';refreshBests()}}
+function resetTarget(){qs=qp=0;$('qshots').textContent='0/10';$('qscore').textContent='0';$('qtarget').textContent='🎯';$('qmsg').textContent='Aim carefully!';$('qresult').textContent=''}
+refreshBests();
+if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+</script></body></html>
