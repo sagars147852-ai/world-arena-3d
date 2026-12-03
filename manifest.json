@@ -1,10 +1,1 @@
-{
-  "name": "World Arena 3D",
-  "short_name": "World Arena",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#07111f",
-  "theme_color": "#07111f",
-  "description": "Sports and playable games hub",
-  "icons": []
-}
+{"name":"World Arena 3D","short_name":"World Arena","start_url":"./","scope":"./","display":"standalone","background_color":"#070b18","theme_color":"#070b18","description":"Sports and gaming universe."}
